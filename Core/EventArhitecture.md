@@ -10,8 +10,9 @@
 ### Представление объекта (Representation)
 
 #### Представление создано
-**событие** REPRESENTATION_CREATED
-** используется ** 
+Событие: **REPRESENTATION_CREATED**
+
+**Используется:** 
 
 * [сокет event/created/representation_with_new_node](https://github.com/hope4b/onto/wiki/%D1%81%D0%BE%D0%BA%D0%B5%D1%82%D1%8B#send-9)
 
