@@ -10,7 +10,7 @@
 ### Представление объекта (Representation)
 
 #### Представление создано
-Событие: **REPRESENTATION_CREATED**
+Событие: **OBJECT_UPDATED**
 
 Используется: 
 
