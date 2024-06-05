@@ -14,7 +14,8 @@
 
 Используется: 
 
-* [сокет event/created/representation_with_new_node](https://github.com/hope4b/onto/wiki/%D1%81%D0%BE%D0%BA%D0%B5%D1%82%D1%8B#send-9)
+* [сокет /create/representation_with_new_node](https://github.com/hope4b/onto/wiki/%D1%81%D0%BE%D0%BA%D0%B5%D1%82%D1%8B#send-9)
+* [сокет /update/node_of_representation_new](https://github.com/hope4b/onto/wiki/%D1%81%D0%BE%D0%BA%D0%B5%D1%82%D1%8B#send-9)
 
 **API**
 `  
@@ -40,10 +41,10 @@ showComment: boolean
 nodeId: string`
 
 **Логика**
-Модуль обеспечивающий обработку события получив на вход событие для представлений у которых type = "NOTE" 
-ищет в пространстве в котором было создано представление объект с установленным шаблоном (есть связь INSTANCE_OF к узлу MetaEntity) 
-и именем полностью равном api.name при сравнении в верхнем регистре. Если такой узел найден, то подготовить и опубликовать событие [updated/representation ](https://github.com/hope4b/onto/wiki/%D1%81%D0%BE%D0%BA%D0%B5%D1%82%D1%8B#message-10) 
+Модуль обеспечивающий обработку события получив на вход событие сформированные сокетами публикующими событие
+
+1. для представлений у которых type = "NOTE"  ищет в пространстве в котором было создано представление объект с установленным шаблоном (есть связь INSTANCE_OF к узлу MetaEntity) и именем полностью равном api.name при сравнении в верхнем регистре. 
+2. Если такой узел найден, то подготовить и опубликовать событие [updated/representation ](https://github.com/hope4b/onto/wiki/%D1%81%D0%BE%D0%BA%D0%B5%D1%82%D1%8B#message-10) 
 где сформировав нужный объект и дополнительно установить идентификатор найденного объекта:
 * api.nodeId - идентификатор найденного объекта
-
-Созданый раннее объект с типом NOTE удалить
+3. Созданный раннее объект с типом NOTE удалить
