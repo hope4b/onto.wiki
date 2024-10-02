@@ -40,9 +40,9 @@ firstName + " " + lastName + " (" + email + ")"
 #### Пример ожидаемого результата после доработки:
 ```json
 {
-    "userId": "a1f77190-1834-4d8c-872d-6f9e7ab4826f",
+    "userId": "a1f77190-1834-4d8c-872d-",
     "userName": "Артем Варкулевич (artem.varkulevich@gmail.com)",
-    "comment": "User entity for 8749cd6c-efba-43f0-bd0b-ec4058590ae7.",
+    "comment": "",
     "role": "OWNER"
 }
 ```
