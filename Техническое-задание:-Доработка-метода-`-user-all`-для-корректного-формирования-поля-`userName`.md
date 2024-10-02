@@ -10,7 +10,7 @@ firstName + " " + lastName + " (" + email + ")"
 #### Пример результата метода `current`:
 ```json
 {
-    "id": "8749cd6c-efba-43f0-bd0b-ec4058590ae7",
+    "id": "8749cd6c-efba-43f0-bd0b-",
     "username": "artem.varkulevich@gmail.com",
     "firstName": "Артем",
     "lastName": "Варкулевич",
@@ -30,9 +30,9 @@ firstName + " " + lastName + " (" + email + ")"
 #### Пример текущего результата метода `/user/all`:
 ```json
 {
-    "userId": "a1f77190-1834-4d8c-872d-6f9e7ab4826f",
-    "userName": "8749cd6c-efba-43f0-bd0b-ec4058590ae7",
-    "comment": "User entity for 8749cd6c-efba-43f0-bd0b-ec4058590ae7.",
+    "userId": "a1f77190-1834-4d8c-872d-",
+    "userName": "8749cd6c-efba-43f0-bd0b-",
+    "comment": "User entity for 8749cd6c-efba-43f0-bd0b-.",
     "role": "OWNER"
 }
 ```
