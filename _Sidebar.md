@@ -1,0 +1,8 @@
+- [Обзор AI-инструментов Onto](Обзор-AI-инструментов-Onto)
+  - [OntoAI в ChatGPT / Умный помощник](OntoAI-в-ChatGPT-Умный-помощник)
+  - [Семантический чат OntoAI в платформе](Семантический-чат-OntoAI-в-платформе)
+  - [Onto GPT: рекомендация шаблона](Onto-GPT-рекомендация-шаблона)
+  - [Дообучение модели OntoAI](Дообучение-модели-OntoAI)
+  - [Onto GPT в чате объекта](Onto-GPT-в-чате-объекта)
+  - [Onto-бот / OntoAI в Telegram](Onto-бот-OntoAI-в-Telegram)
+  - [Onto MCP-сервер](Onto-MCP-сервер)
