@@ -29,4 +29,3 @@ OntoAI — общий слой интеллектуальных помощник
 - [Дообучение модели OntoAI](Дообучение-модели-OntoAI)
 - [Onto GPT в чате объекта](Onto-GPT-в-чате-объекта)
 - [Onto-бот / OntoAI в Telegram](Onto-бот-OntoAI-в-Telegram)
-- [Onto MCP-сервер](Onto-MCP-сервер)
