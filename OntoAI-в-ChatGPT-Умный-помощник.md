@@ -1,4 +1,4 @@
-# OntoAI в ChatGPT / Умный помощник
+# OntoAI в ChatGPT / Custom GPT
 
 ## Описание
 
