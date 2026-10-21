@@ -32,7 +32,8 @@
   - [Onto GPT в чате объекта](Onto-GPT-в-чате-объекта)
 
 - [Работа с Onto через чат-помощников](Работа-с-Onto-через-чат-помощников)
-  - [OntoAI в ChatGPT / Custom GPT](OntoAI-в-ChatGPT-Умный-помощник)
+  - [Умный помощник Onto](OntoAI-в-ChatGPT-Умный-помощник)
+  - [Custom GPT для работы с Onto](Custom-GPT-для-работы-с-Onto)
   - [Onto-бот / OntoAI в Telegram](Onto-бот-OntoAI-в-Telegram)
 
 - [Работа с Onto через внешних AI-агентов](Работа-с-Onto-через-внешних-AI-агентов)

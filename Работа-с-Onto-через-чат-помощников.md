@@ -5,5 +5,6 @@
 
 ## Разделы
 
-- [OntoAI в ChatGPT / Custom GPT](OntoAI-в-ChatGPT-Умный-помощник)
+- [Умный помощник Onto](OntoAI-в-ChatGPT-Умный-помощник)
+- [Custom GPT для работы с Onto](Custom-GPT-для-работы-с-Onto)
 - [Onto-бот / OntoAI в Telegram](Onto-бот-OntoAI-в-Telegram)
